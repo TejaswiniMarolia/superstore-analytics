@@ -59,4 +59,20 @@ superstore-analytics/
 - Perform time-series forecasting
 
 - Automate insights generation
+ 
+ 📊 Tableau Dashboard (Interactive)
+
+Explore the Superstore sales data with an interactive dashboard built in Tableau Public.  
+Use the filters to focus on regions, segments, or time periods.
+
+**Interactive link:**  
+🔗 https://public.tableau.com/authoring/SuperstoreSalesAnalyticsDashboard_17697464153420/SuperstoreSalesAnalyticsDashboard#1
+
+**Preview:**
+
+<img width="1892" height="916" alt="image" src="https://github.com/user-attachments/assets/6b1b640b-ea9e-487c-9f19-8ff07a27399b" />
+
+
+
+
 
